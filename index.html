@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khitanan Khairul Basyar</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Georgia,serif;
+ background:#f6f0e5;
+ color:#51432f;
+ text-align:center;
+}
+.cover{
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:30px 18px;
+ background:linear-gradient(145deg,#123d32,#205b47,#123d32);
+ color:#f8e7b6;
+}
+.frame{
+ width:100%;
+ max-width:440px;
+ padding:38px 23px;
+ border:2px solid #d8bd7a;
+ outline:1px solid #d8bd7a;
+ outline-offset:7px;
+}
+.small{font-size:13px;letter-spacing:3px}
+h1{font-size:38px;margin:22px 0 10px}
+.gold{color:#e8ce8d}
+button{
+ background:#e5c982;
+ color:#254436;
+ border:0;
+ padding:15px 30px;
+ border-radius:30px;
+ font-size:15px;
+ font-weight:bold;
+ margin-top:28px;
+ cursor:pointer;
+}
+section{
+ padding:55px 20px;
+ max-width:650px;
+ margin:auto;
+}
+h2{color:#24513d;font-size:27px}
+.line{
+ width:75px;height:2px;
+ background:#c5a65d;
+ margin:20px auto;
+}
+.name{font-size:34px;color:#24513d}
+.card{
+ background:#fffdf7;
+ border:1px solid #ddc995;
+ border-radius:18px;
+ padding:27px 18px;
+ margin:20px auto;
+ box-shadow:0 5px 20px #0000000b;
+}
+.date{font-size:23px;color:#24513d}
+.photo{
+ width:100%;
+ min-height:180px;
+ border:2px dashed #c5a65d;
+ border-radius:15px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ color:#897650;
+ background:#f9f4e9;
+ padding:20px;
+}
+footer{
+ background:#153d32;
+ color:#f4e4bb;
+ padding:35px 15px;
+}
+p{line-height:1.8}
+.hidden{display:none}
+</style>
+</head>
+<body>
+
+<div class="cover" id="cover">
+ <div class="frame">
+  <div class="small">UNDANGAN KHITANAN</div>
+  <p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p>Dengan memohon rahmat dan ridha Allah SWT</p>
+  <div class="line"></div>
+  <h1 class="gold">Khairul Basyar</h1>
+  <p>Kami mengundang Bapak/Ibu/Saudara/i<br>
+  untuk menghadiri acara khitanan putra kami.</p>
+  <button onclick="openInvitation()">BUKA UNDANGAN</button>
+ </div>
+</div>
+
+<main id="content" class="hidden">
+
+<section>
+ <p class="small">UNDANGAN KELUARGA</p>
+ <h2>Assalamu'alaikum<br>Warahmatullahi Wabarakatuh</h2>
+ <div class="line"></div>
+ <p>Dengan penuh rasa syukur ke hadirat Allah SWT,
+ kami bermaksud mengundang Bapak/Ibu/Saudara/i
+ untuk menghadiri acara khitanan putra kami:</p>
+ <h1 class="name">Khairul Basyar</h1>
+ <p>Putra dari</p>
+ <p><b>Bpk. Totong Barjah, S.E.</b><br>
+ Sekdes Desa Keboncau<br>
+ dan<br>
+ <b>Ibu Kiki Rizqi Aprilia</b></p>
+</section>
+
+<section>
+ <h2>Foto Keluarga</h2>
+ <div class="line"></div>
+ <div class="photo">
+ Foto Khairul Basyar dan keluarga<br>
+ Akan ditambahkan
+ </div>
+</section>
+
+<section>
+ <h2>Waktu Acara</h2>
+ <div class="line"></div>
+ <div class="card">
+  <p class="date"><b>Sabtu</b></p>
+  <h1 class="name">16 Januari 2027</h1>
+  <p>8 Sya'ban 1448 Hijriah</p>
+  <div class="line"></div>
+  <p><b>PUKUL</b></p>
+  <h2>09.00 WIB – Selesai</h2>
+ </div>
+</section>
+
+<section>
+ <h2>Tempat Acara</h2>
+ <div class="line"></div>
+ <div class="card">
+  <p>Lokasi acara akan ditambahkan.</p>
+  <p>Alamat dan tautan Google Maps menyusul.</p>
+ </div>
+</section>
+
+<section>
+ <h2>Keluarga Besar</h2>
+ <div class="line"></div>
+ <div class="card">
+  <p>(Alm.) Bapak H. Ulis Juhanda<br>
+  dan<br>
+  (Almh.) Ibu Ijah</p>
+  <div class="line"></div>
+  <p>(Alm.) Bapak H. Lelet Ependi<br>
+  dan<br>
+  (Almh.) Ibu Guru Yuyum, STM</p>
+ </div>
+ <p><b>Turut mengundang:</b><br>
+ Segenap keluarga</p>
+</section>
+
+<section>
+ <h2>Merupakan Suatu Kehormatan</h2>
+ <div class="line"></div>
+ <p>Merupakan suatu kehormatan dan kebahagiaan
+ bagi kami apabila Bapak/Ibu/Saudara/i berkenan
+ hadir untuk memberikan doa restu.</p>
+ <p>Atas kehadiran dan doa restunya,
+ kami ucapkan terima kasih.</p>
+ <h2>Wassalamu'alaikum<br>Warahmatullahi Wabarakatuh</h2>
+ <h2 class="name">Keluarga Besar</h2>
+ <p><b>Totong Barjah, S.E.<br>
+ & Kiki Rizqi Aprilia</b></p>
+</section>
+
+</main>
+
+<footer>
+ <p>Undangan Khitanan</p>
+ <h2 class="gold">Khairul Basyar</h2>
+ <p>Semoga menjadi anak yang saleh.</p>
+</footer>
+
+<script>
+function openInvitation(){
+ document.getElementById('cover').style.display='none';
+ document.getElementById('content').classList.remove('hidden');
+ window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
