@@ -113,14 +113,14 @@ p{line-height:1.8}
 .bottom-nav a{
  color:#f4e4bb;
  text-decoration:none;
- font-size:11px;
+ font-size:9px;
  display:flex;
  flex-direction:column;
  align-items:center;
  gap:4px;
 }
 .bottom-nav .nav-icon{
- font-size:23px;
+ font-size:19px;
  color:#e8ce8d;
 }
 main{
@@ -197,7 +197,7 @@ main{
  <b>Ibu Kiki Rizqi Aprilia</b></p>
 </section>
 
-<section>
+ <section id="foto-keluarga">
 <div class="card">
   <img src="foto-keluarga.jpg"
        alt="Foto keluarga Khairul Basyar"
@@ -276,7 +276,7 @@ main{
  </div>
 </section>
 
-<section>
+<section id="penutup">
  <h2>Merupakan Suatu Kehormatan</h2>
  <div class="line"></div>
  <p>Merupakan suatu kehormatan dan kebahagiaan
@@ -295,7 +295,10 @@ main{
   <span class="nav-icon">⌂</span>
   Beranda
  </a>
-
+<a href="#foto-keluarga">
+ <span class="nav-icon">♡</span>
+ Foto
+</a>
  <a href="#acara">
   <span class="nav-icon">▦</span>
   Acara
@@ -315,7 +318,10 @@ main{
   <span class="nav-icon">♙</span>
   Keluarga
  </a>
-
+<a href="#penutup">
+ <span class="nav-icon">✉</span>
+ Penutup
+</a>
 </nav>
 </main>
 
@@ -358,6 +364,13 @@ function showPage(pageId){
 
  window.scrollTo(0,0);
 }
+document.querySelectorAll('.bottom-nav a').forEach(link=>{
+ link.addEventListener('click', function(event){
+  event.preventDefault();
+  const pageId = this.getAttribute('href').replace('#','');
+  showPage(pageId);
+ });
+});
 </script>
 
  <audio id="musik" loop>
