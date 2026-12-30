@@ -146,6 +146,52 @@ main{
  color:#205b47;
  font-size:19px;
 }
+ .countdown-box {
+ background: #f5efe2;
+ border: 1px solid #c5a66b;
+ border-radius: 15px;
+ padding: 15px 10px;
+ margin: 20px 0;
+ text-align: center;
+ box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.countdown-box h3 {
+ color: #80632e;
+ margin: 0 0 15px;
+ font-size: 18px;
+}
+
+#countdown {
+ display: flex;
+ justify-content: center;
+ gap: 8px;
+}
+
+#countdown div {
+ background: #254c3b;
+ color: white;
+ border-radius: 9px;
+ padding: 10px 5px;
+ min-width: 55px;
+}
+
+#countdown span {
+ display: block;
+ font-size: 25px;
+ font-weight: bold;
+}
+
+#countdown small {
+ font-size: 10px;
+ color: #f5dfad;
+}
+
+.countdown-box p {
+ color: #80632e;
+ font-size: 12px;
+ margin: 12px 0 0;
+}
 </style>
 </head>
 <body>
@@ -190,7 +236,19 @@ main{
  kami bermaksud mengundang Bapak/Ibu/Saudara/i
  untuk menghadiri acara khitanan putra kami:</p>
  <h1 class="name">Khairul Basyar</h1>
- <p>Putra dari</p>
+
+<div class="countdown-box">
+ <h3>Menuju Hari Bahagia</h3>
+ <div id="countdown">
+  <div><span id="hari">00</span><small>Hari</small></div>
+  <div><span id="jam">00</span><small>Jam</small></div>
+  <div><span id="menit">00</span><small>Menit</small></div>
+  <div><span id="detik">00</span><small>Detik</small></div>
+ </div>
+ <p>16 Januari 2027 • 09.00 WIB</p>
+</div>
+
+<p>Putra dari</p>
  <p><b>Bpk. Totong Barjah, S.E.</b><br>
  Sekdes Desa Keboncau<br>
  dan<br>
@@ -371,6 +429,30 @@ document.querySelectorAll('.bottom-nav a').forEach(link=>{
   showPage(pageId);
  });
 });
+ function updateCountdown(){
+ const tujuan = new Date("2027-01-16T09:00:00+07:00").getTime();
+ const sekarang = new Date().getTime();
+ const selisih = tujuan - sekarang;
+
+ if(selisih <= 0){
+  document.getElementById("countdown").innerHTML =
+   "<p>Acara telah dimulai. Selamat berbahagia!</p>";
+  return;
+ }
+
+ const hari = Math.floor(selisih / (1000*60*60*24));
+ const jam = Math.floor((selisih / (1000*60*60)) % 24);
+ const menit = Math.floor((selisih / (1000*60)) % 60);
+ const detik = Math.floor((selisih / 1000) % 60);
+
+ document.getElementById("hari").textContent = hari;
+ document.getElementById("jam").textContent = String(jam).padStart(2,"0");
+ document.getElementById("menit").textContent = String(menit).padStart(2,"0");
+ document.getElementById("detik").textContent = String(detik).padStart(2,"0");
+}
+
+updateCountdown();
+setInterval(updateCountdown,1000);
 </script>
 
  <audio id="musik" loop>
