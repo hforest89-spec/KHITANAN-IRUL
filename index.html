@@ -45,9 +45,20 @@ button{
  cursor:pointer;
 }
 section{
- padding:55px 20px;
+ padding:35px 20px;
  max-width:650px;
+ width:100%;
+ height:calc(100vh - 65px);
  margin:auto;
+ display:none;
+ overflow-y:auto;
+ align-items:center;
+ justify-content:center;
+ flex-direction:column;
+}
+
+section.active{
+ display:flex;
 }
 h2{color:#24513d;font-size:27px}
 .line{
@@ -288,15 +299,32 @@ main{
  <p>Semoga menjadi anak yang saleh.</p>
 </footer>
 
+
 <script>
 function openInvitation(){
  document.getElementById('cover').style.display='none';
  document.getElementById('content').classList.remove('hidden');
+
  const musik = document.getElementById('musik');
  musik.play().catch(error => console.log(error));
+
+ showPage('beranda');
+}
+
+function showPage(pageId){
+ document.querySelectorAll('#content section').forEach(section=>{
+  section.classList.remove('active');
+ });
+
+ const halaman = document.getElementById(pageId);
+ if(halaman){
+  halaman.classList.add('active');
+ }
+
  window.scrollTo(0,0);
 }
 </script>
+
  <audio id="musik" loop>
   <source src="musik.mp3" type="audio/mpeg">
 </audio>
