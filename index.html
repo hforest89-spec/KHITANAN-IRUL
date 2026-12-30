@@ -84,6 +84,37 @@ footer{
 }
 p{line-height:1.8}
 .hidden{display:none}
+
+/* MENU NAVIGASI BAWAH */
+.bottom-nav{
+ position:fixed;
+ bottom:0;
+ left:0;
+ width:100%;
+ background:#153d32;
+ display:flex;
+ justify-content:space-around;
+ padding:10px 3px;
+ border-top:2px solid #d8bd7a;
+ z-index:999;
+ box-shadow:0 -3px 15px #00000020;
+}
+.bottom-nav a{
+ color:#f4e4bb;
+ text-decoration:none;
+ font-size:11px;
+ display:flex;
+ flex-direction:column;
+ align-items:center;
+ gap:4px;
+}
+.bottom-nav .nav-icon{
+ font-size:23px;
+ color:#e8ce8d;
+}
+main{
+ padding-bottom:80px;
+}
 </style>
 </head>
 <body>
@@ -114,7 +145,7 @@ p{line-height:1.8}
 
 <main id="content" class="hidden">
 
-<section>
+<section id="beranda">
  <p class="small">UNDANGAN KELUARGA</p>
  <h2>Assalamu'alaikum<br>Warahmatullahi Wabarakatuh</h2>
  <div class="line"></div>
@@ -137,7 +168,7 @@ p{line-height:1.8}
 </div>
 </section>
 
-<section>
+<section id="acara">
  <h2>Waktu Acara</h2>
  <div class="line"></div>
  <div class="card">
@@ -150,7 +181,7 @@ p{line-height:1.8}
  </div>
 </section>
 
-<section>
+<section id="lokasi">
  <h2>Tempat Acara</h2>
  <div class="line"></div>
 
@@ -181,7 +212,7 @@ p{line-height:1.8}
  </div>
 </section>
 
-<section>
+<section id="keluarga">
  <h2>Keluarga Besar</h2>
  <div class="line"></div>
  <div class="card">
@@ -193,8 +224,19 @@ p{line-height:1.8}
   dan<br>
   (Almh.) Ibu Guru Yuyum, STM</p>
  </div>
- <p><b>Turut mengundang:</b><br>
+  <p><b>Turut mengundang:</b><br>
  Segenap keluarga</p>
+</section>
+
+<section id="hiburan">
+ <h2>HIBURAN</h2>
+ <div class="line"></div>
+ <div class="card">
+  <h2 class="gold">Live Music</h2>
+  <h2>BN Entertainment</h2>
+  <p>Hadir memeriahkan suasana dan kebersamaan
+  dalam acara khitanan Khairul Basyar.</p>
+ </div>
 </section>
 
 <section>
@@ -210,7 +252,34 @@ p{line-height:1.8}
  <p><b>Totong Barjah, S.E.<br>
  & Kiki Rizqi Aprilia</b></p>
 </section>
+<nav class="bottom-nav">
 
+ <a href="#beranda">
+  <span class="nav-icon">⌂</span>
+  Beranda
+ </a>
+
+ <a href="#acara">
+  <span class="nav-icon">▦</span>
+  Acara
+ </a>
+
+ <a href="#hiburan">
+  <span class="nav-icon">♫</span>
+  Hiburan
+ </a>
+
+ <a href="#lokasi">
+  <span class="nav-icon">⌖</span>
+  Lokasi
+ </a>
+
+ <a href="#keluarga">
+  <span class="nav-icon">♙</span>
+  Keluarga
+ </a>
+
+</nav>
 </main>
 
 <footer>
