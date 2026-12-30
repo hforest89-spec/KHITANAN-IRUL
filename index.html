@@ -215,6 +215,29 @@ main{
 #foto-keluarga a.btn:last-of-type {
  background: #a88748;
 }
+ 
+/* PERBAIKAN TAMPILAN BERANDA */
+#beranda {
+ justify-content: flex-start;
+ padding-top: 25px;
+ padding-bottom: 35px;
+}
+
+#beranda h2 {
+ font-size: 20px;
+ line-height: 1.4;
+ margin: 10px 0 8px;
+}
+
+#beranda .line {
+ margin: 8px auto;
+}
+
+#beranda p {
+ line-height: 1.6;
+ margin: 8px 0;
+}
+
 </style>
 </head>
 <body>
@@ -282,11 +305,13 @@ main{
 </section>
 
  
-<section id="foto-keluarga">
- <div class="card">
-  <img src="foto-keluarga.jpg"
-       alt="Foto keluarga Khairul Basyar"
-       style="width:100%; border-radius:15px;">
+<img src="foto-keluarga.jpg"
+     alt="Foto keluarga Khairul Basyar"
+     style="width:100%;
+            height:auto;
+            display:block;
+            object-fit:contain;
+            border-radius:15px;">
  </div>
 
  <div class="card">
