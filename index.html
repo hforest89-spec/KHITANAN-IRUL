@@ -126,6 +126,26 @@ p{line-height:1.8}
 main{
  padding-bottom:80px;
 }
+ 
+.guest-box{
+ background:#fff;
+ color:#51432f;
+ border-radius:12px;
+ padding:10px 15px;
+ margin:20px auto;
+ max-width:300px;
+ border:2px solid #d8bd7a;
+ box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+.guest-box p{
+ margin:4px;
+ font-size:13px;
+}
+.guest-box h3{
+ margin:7px 0;
+ color:#205b47;
+ font-size:19px;
+}
 </style>
 </head>
 <body>
@@ -146,6 +166,12 @@ main{
             border:3px solid #d8bd7a;
             margin:18px auto;
             display:block;">
+
+<div class="guest-box">
+ <p>Kepada Yth.</p>
+ <h3 id="namaTamu">Bapak/Ibu/Saudara/i</h3>
+ <p>Di tempat</p>
+</div>
 
 <h1 class="gold">Khairul Basyar</h1>
   <p>Kami mengundang Bapak/Ibu/Saudara/i<br>
@@ -301,6 +327,15 @@ main{
 
 
 <script>
+ 
+const params = new URLSearchParams(window.location.search);
+const nama = params.get('to');
+
+if(nama){
+ document.getElementById('namaTamu').textContent =
+ nama.replace(/\+/g,' ');
+}
+
 function openInvitation(){
  document.getElementById('cover').style.display='none';
  document.getElementById('content').classList.remove('hidden');
